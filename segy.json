@@ -1,0 +1,52 @@
+{
+    "name": "segy",
+    "version": "1.0.0",
+    "description": "SEG-Y seismic viewer",
+    "filters": [
+        "segydec"
+    ],
+    "help": "This filter draws the traces of SEG-Y seismic files as one picture, with a time scale: all the traces side by side, or the middle section of a volume. What goes both ways is drawn from blue to red, and what does not (speeds) from violet to yellow.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/segy",
+    "projects": [
+        "gpac"
+    ],
+    "filter_source": {
+        "segydec": "dec_segy.c"
+    },
+    "extension": {
+        "sgy": "img",
+        "segy": "img"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18",
+        "mm_solver_1.0.19"
+    ],
+    "Format": [
+        "SEG-Y"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "SEG-Y revisions 0 to 2.1 are open standards of the Society of Exploration Geophysicists",
+        "checked": "2026-12-27"
+    }
+}
